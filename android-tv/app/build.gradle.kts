@@ -18,7 +18,7 @@ android {
         buildConfigField(
             "String",
             "VPMED_WEB_URL",
-            "\"https://ais-pre-43fviie2cwcbjezgorczvj-541005643676.asia-east1.run.app\""
+            "\"https://vpmedtivi.vercel.app\""
         )
     }
 
