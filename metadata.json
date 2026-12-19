@@ -1,0 +1,6 @@
+{
+  "name": "XemTV",
+  "description": "Ứng dụng xem truyền hình trực tuyến tiếng Việt tối ưu cho Tivi Xiaomi nội địa chạy Android TV với điều khiển D-pad, hỗ trợ HLS/M3U và hẹn giờ tắt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
